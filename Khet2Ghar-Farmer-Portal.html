@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khet2Ghar | Farmer Portal</title>
+<style>
+:root{--green:#1f6b3a;--deep:#123f24;--soft:#e8f3eb;--bg:#f5f7f4;--line:#e1e7df;--ink:#1c2a20;--muted:#66736a;--amber:#fff4da;--blue:#e6effc}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,Segoe UI,Roboto,sans-serif}.app{min-height:100vh;display:flex}.sidebar{width:236px;background:var(--deep);color:white;padding:20px 12px;position:fixed;inset:0 auto 0 0;overflow:auto;z-index:5}.brand{font-size:21px;font-weight:750;padding:0 10px 3px}.tag{font-size:11px;color:#c7ddcc;padding:0 10px 18px}.nav-label{font-size:10px;letter-spacing:1.3px;text-transform:uppercase;opacity:.6;margin:18px 10px 6px}.nav a{display:flex;gap:11px;align-items:center;color:#dcebe0;text-decoration:none;padding:10px;border-radius:9px;margin:2px 0}.nav a:hover,.nav a.active{background:white;color:var(--deep);font-weight:650}.ico{width:20px;text-align:center}.main{margin-left:236px;min-width:0;flex:1}.top{height:64px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 28px;gap:14px;position:sticky;top:0;z-index:3}.crumb{font-weight:650}.top-right{margin-left:auto;display:flex;align-items:center;gap:15px}.verified{font-size:12px;background:var(--soft);color:var(--green);padding:5px 10px;border-radius:30px}.avatar{width:34px;height:34px;background:var(--green);color:white;border-radius:50%;display:grid;place-items:center;font-weight:700}.menu{display:none}.content{max-width:1250px;margin:auto;padding:26px}.page{display:none}.page.active{display:block}h1{font-size:25px;letter-spacing:-.4px;margin:0 0 5px}h2{font-size:17px;margin:0 0 12px}.sub{color:var(--muted);margin:0 0 22px}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:17px;box-shadow:0 1px 3px #143c1e0c}.stat-label{font-size:13px;color:var(--muted)}.stat-value{font-size:27px;font-weight:750;margin:4px 0}.stat-foot{font-size:12px;color:var(--green)}.grid2{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}.card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.card-head h2{margin:0}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:8px 13px;font:inherit;font-size:13px;cursor:pointer}.btn:hover{border-color:var(--green)}.primary{background:var(--green);color:white;border-color:var(--green)}.danger{color:#a42b2b;border-color:#efc4c4}.muted{color:var(--muted)}.badge{display:inline-block;border-radius:30px;padding:3px 9px;font-size:11px;font-weight:650;background:#eceeeb;color:#59645d}.ok{background:var(--soft);color:var(--green)}.pending{background:var(--amber);color:#8a5a00}.processing{background:var(--blue);color:#1f4f99}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th{text-align:left;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px;border-bottom:1px solid var(--line);padding:9px}td{padding:12px 9px;border-bottom:1px solid var(--line);font-size:13px}tbody tr:last-child td{border-bottom:0}.product{display:flex;align-items:center;gap:10px}.thumb{width:42px;height:42px;border-radius:9px;background:var(--soft);display:grid;place-items:center;font-size:23px}.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.quick button{text-align:left;padding:13px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer}.quick button b{display:block;margin-bottom:3px}.quick button span{font-size:12px;color:var(--muted)}.notice{background:#f1f7f2;border:1px solid #d8e9dc;border-radius:10px;padding:13px 15px;margin:15px 0;color:#315d3c;font-size:13px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:grid;gap:5px}.field label{font-size:13px;font-weight:650}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px 11px;font:inherit;background:#fff;color:var(--ink)}.field textarea{min-height:75px;resize:vertical}.full{grid-column:1/-1}.form-actions{display:flex;gap:8px;margin-top:16px}.listing-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.listing{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px}.listing-top{display:flex;justify-content:space-between;align-items:start}.listing-emoji{font-size:30px;background:var(--soft);border-radius:10px;padding:8px}.listing h3{font-size:15px;margin:12px 0 2px}.price{font-size:20px;font-weight:750;color:var(--green)}.listing-meta{font-size:12px;color:var(--muted);margin:8px 0 12px}.actions{display:flex;gap:7px}.actions .btn{padding:6px 10px}.empty{padding:35px;text-align:center;color:var(--muted)}.barline{display:flex;justify-content:space-between;font-size:13px;margin:10px 0 5px}.track{height:8px;background:var(--soft);border-radius:20px;overflow:hidden}.fill{height:100%;background:var(--green);border-radius:20px}.modal{display:none;position:fixed;inset:0;background:#10231588;z-index:10;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.modal-box{background:#fff;border-radius:14px;padding:22px;width:min(650px,100%);max-height:92vh;overflow:auto}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.close{font-size:22px;border:0;background:none;cursor:pointer}.profile-row{display:flex;gap:14px;align-items:center;margin-bottom:20px}.big-avatar{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-size:28px}.mobile-backdrop{display:none}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}.listing-cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.sidebar{transform:translateX(-100%);transition:.2s}.sidebar.open{transform:none}.main{margin-left:0}.menu{display:block}.top{padding:0 15px}.content{padding:20px 14px}.grid2{grid-template-columns:1fr}.listing-cards{grid-template-columns:1fr}.mobile-backdrop.show{display:block;position:fixed;inset:0;background:#0006;z-index:4}}
+@media(max-width:460px){.cards{grid-template-columns:1fr 1fr;gap:8px}.card{padding:13px}.stat-value{font-size:22px}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.verified{display:none}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+ <div class="brand">🌱 Khet2Ghar</div><div class="tag">From Farm to Home · Farmer Portal</div>
+ <nav class="nav">
+  <div class="nav-label">Workspace</div>
+  <a href="#" class="active" data-page="dashboard"><span class="ico">▦</span>Dashboard</a>
+  <a href="#" data-page="listings"><span class="ico">🥛</span>My Listings</a>
+  <a href="#" data-page="add"><span class="ico">＋</span>Add a Product</a>
+  <a href="#" data-page="orders"><span class="ico">🧾</span>Orders</a>
+  <div class="nav-label">Business</div>
+  <a href="#" data-page="earnings"><span class="ico">💰</span>Earnings & Payments</a>
+  <a href="#" data-page="profile"><span class="ico">👤</span>Farm Profile & Verification</a>
+  <a href="#" data-page="help"><span class="ico">❔</span>Help & Support</a>
+ </nav>
+</aside>
+<div class="mobile-backdrop" id="backdrop" onclick="toggleMenu()"></div>
+<div class="main">
+ <header class="top"><button class="btn menu" onclick="toggleMenu()">☰</button><div class="crumb" id="crumb">Dashboard</div><div class="top-right"><span class="verified">✓ Farmer verified</span><span class="muted">Namaste,</span><b>Sita</b><div class="avatar">S</div></div></header>
+ <main class="content">
+  <section class="page active" id="dashboard">
+   <h1>Good morning, Sita 👋</h1><p class="sub">Here’s what’s happening with your farm store today.</p>
+   <div class="notice">✓ Your farmer profile is verified. Your products can be seen by customers on Khet2Ghar.</div>
+   <div class="cards">
+    <div class="card"><div class="stat-label">Active listings</div><div class="stat-value" id="statListings">4</div><div class="stat-foot">Products visible to customers</div></div>
+    <div class="card"><div class="stat-label">New orders</div><div class="stat-value" id="statOrders">3</div><div class="stat-foot">Need your attention</div></div>
+    <div class="card"><div class="stat-label">This month’s sales</div><div class="stat-value">Rs 18,450</div><div class="stat-foot">↑ 12% from last month</div></div>
+    <div class="card"><div class="stat-label">Pending payout</div><div class="stat-value">Rs 4,250</div><div class="stat-foot">Next settlement: 26 Dec</div></div>
+   </div>
+   <div class="grid2">
+    <div class="card"><div class="card-head"><h2>Recent orders</h2><button class="btn" onclick="showPage('orders')">View all →</button></div>
+     <div class="table-wrap"><table><thead><tr><th>Order</th><th>Product</th><th>Quantity</th><th>Delivery date</th><th>Status</th></tr></thead><tbody id="recentOrders"></tbody></table></div>
+    </div>
+    <div class="card"><div class="card-head"><h2>Quick actions</h2></div><div class="quick">
+      <button onclick="showPage('add')"><b>＋ Add product</b><span>List milk or farm produce</span></button>
+      <button onclick="showPage('listings')"><b>▤ Manage listings</b><span>Update price and quantity</span></button>
+      <button onclick="showPage('orders')"><b>🧾 View orders</b><span>Prepare customer orders</span></button>
+      <button onclick="showPage('earnings')"><b>₹ Earnings</b><span>Track your payments</span></button>
+     </div>
+    </div>
+   </div>
+   <div class="card" style="margin-top:16px"><div class="card-head"><h2>Your store at a glance</h2><span class="badge ok">Store open</span></div>
+    <div class="barline"><span>Milk · 1 litre packs</span><b>18 available</b></div><div class="track"><div class="fill" style="width:72%"></div></div>
+    <div class="barline"><span>Seasonal vegetables</span><b>32 kg available</b></div><div class="track"><div class="fill" style="width:55%"></div></div>
+    <div class="barline"><span>Fresh paneer</span><b>5 kg available</b></div><div class="track"><div class="fill" style="width:30%"></div></div>
+   </div>
+  </section>
+
+  <section class="page" id="listings">
+   <h1>My product listings</h1><p class="sub">Manage the products customers can browse and order from your farm.</p>
+   <div class="card"><div class="card-head"><h2>All products</h2><button class="btn primary" onclick="showPage('add')">＋ Add product</button></div>
+    <div class="table-wrap"><table><thead><tr><th>Product</th><th>Price</th><th>Available quantity</th><th>Unit</th><th>Status</th><th>Actions</th></tr></thead><tbody id="listingRows"></tbody></table></div>
+   </div>
+  </section>
+
+  <section class="page" id="add">
+   <h1 id="addTitle">Add a new product</h1><p class="sub">Tell customers what you have available. Keep quantity and availability up to date.</p>
+   <div class="card">
+    <form id="productForm">
+     <input type="hidden" id="editId">
+     <div class="formgrid">
+      <div class="field"><label for="pname">Product name *</label><input id="pname" required placeholder="e.g. Fresh cow milk"></div>
+      <div class="field"><label for="category">Category *</label><select id="category" required><option value="">Choose category</option><option>Milk & Dairy</option><option>Vegetables</option><option>Fruits</option><option>Grains & Pulses</option><option>Eggs & Poultry</option><option>Other farm produce</option></select></div>
+      <div class="field"><label for="price">Price (Rs) *</label><input id="price" type="number" min="1" required placeholder="e.g. 105"></div>
+      <div class="field"><label for="unit">Price per unit *</label><select id="unit"><option>litre</option><option>kg</option><option>dozen</option><option>piece</option><option>packet</option></select></div>
+      <div class="field"><label for="qty">Available quantity *</label><input id="qty" type="number" min="0" step="0.1" required placeholder="e.g. 20"></div>
+      <div class="field"><label for="available">Availability *</label><select id="available"><option>Available today</option><option>Available tomorrow</option><option>Pre-order</option><option>Temporarily unavailable</option></select></div>
+      <div class="field"><label for="harvest">Harvest / collection date</label><input id="harvest" type="date"></div>
+      <div class="field"><label for="area">Pickup / farm location</label><input id="area" placeholder="e.g. Suryabinayak, Bhaktapur"></div>
+      <div class="field full"><label for="description">Product details</label><textarea id="description" placeholder="Describe freshness, variety, how it is produced, or other useful details."></textarea></div>
+     </div>
+     <div class="notice">Your listing will be shown to customers after any required product or quality checks. Use an accurate price and quantity.</div>
+     <div class="form-actions"><button class="btn primary" type="submit">Publish listing</button><button class="btn" type="button" onclick="resetProductForm();showPage('listings')">Cancel</button></div>
+    </form>
+   </div>
+  </section>
+
+  <section class="page" id="orders">
+   <h1>Customer orders</h1><p class="sub">Review advance orders and keep customers updated on preparation.</p>
+   <div class="card"><div class="card-head"><h2>All orders</h2><select id="orderFilter" class="btn" onchange="renderOrders()"><option value="All">All statuses</option><option>New</option><option>Preparing</option><option>Ready for pickup</option><option>Completed</option></select></div>
+    <div class="table-wrap"><table><thead><tr><th>Order ID</th><th>Customer</th><th>Product</th><th>Qty</th><th>Total</th><th>Delivery date</th><th>Status / action</th></tr></thead><tbody id="orderRows"></tbody></table></div>
+   </div>
+  </section>
+
+  <section class="page" id="earnings">
+   <h1>Earnings & payments</h1><p class="sub">See how much you have earned and what is scheduled for payout.</p>
+   <div class="cards">
+    <div class="card"><div class="stat-label">Total sales · December</div><div class="stat-value">Rs 18,450</div><div class="stat-foot">Before platform and delivery deductions</div></div>
+    <div class="card"><div class="stat-label">Paid to you</div><div class="stat-value">Rs 12,700</div><div class="stat-foot">Successfully settled</div></div>
+    <div class="card"><div class="stat-label">Pending payout</div><div class="stat-value">Rs 4,250</div><div class="stat-foot">Scheduled for 26 Dec</div></div>
+    <div class="card"><div class="stat-label">Platform commission</div><div class="stat-value">Rs 250</div><div class="stat-foot">Illustrative sample figures</div></div>
+   </div>
+   <div class="card"><div class="card-head"><h2>Recent settlements</h2><span class="badge ok">Digital payments</span></div>
+    <div class="table-wrap"><table><thead><tr><th>Date</th><th>Reference</th><th>Sales amount</th><th>Commission</th><th>You receive</th><th>Status</th></tr></thead><tbody>
+     <tr><td>22 Dec 2026</td><td>K2G-24018</td><td>Rs 3,150</td><td>Rs 150</td><td><b>Rs 3,000</b></td><td><span class="badge ok">Paid</span></td></tr>
+     <tr><td>19 Dec 2026</td><td>K2G-23902</td><td>Rs 2,100</td><td>Rs 100</td><td><b>Rs 2,000</b></td><td><span class="badge ok">Paid</span></td></tr>
+     <tr><td>26 Dec 2026</td><td>K2G-24107</td><td>Rs 4,500</td><td>Rs 250</td><td><b>Rs 4,250</b></td><td><span class="badge pending">Pending</span></td></tr>
+    </tbody></table></div>
+   </div>
+   <div class="notice">Payout amounts and commission shown here are sample figures for the prototype. Actual settlement rules will be confirmed for the Khet2Ghar pilot.</div>
+  </section>
+
+  <section class="page" id="profile">
+   <h1>Farm profile & verification</h1><p class="sub">Help customers know who they are buying from.</p>
+   <div class="card">
+    <div class="profile-row"><div class="big-avatar">👩‍🌾</div><div><h2 style="margin:0">Sita's Dairy & Farm</h2><span class="badge ok">✓ Verified farmer</span><div class="muted" style="font-size:13px">Bhaktapur, Bagmati Province</div></div></div>
+    <div class="formgrid">
+     <div class="field"><label>Farmer / business name</label><input value="Sita's Dairy & Farm"></div>
+     <div class="field"><label>Contact number</label><input value="98XXXXXXXX"></div>
+     <div class="field"><label>District</label><input value="Bhaktapur"></div>
+     <div class="field"><label>Municipality / location</label><input value="Suryabinayak"></div>
+     <div class="field"><label>Farm type</label><select><option>Dairy and mixed farming</option><option>Vegetable farm</option><option>Fruit farm</option><option>Other</option></select></div>
+     <div class="field"><label>Preferred language</label><select><option>Nepali</option><option>English</option></select></div>
+     <div class="field full"><label>About your farm</label><textarea>Family-run farm supplying fresh milk and seasonal produce to nearby households.</textarea></div>
+    </div>
+    <div class="notice">Verification status: Approved. Your identity and farm details have been reviewed by the Khet2Ghar team. Update details if they change.</div>
+    <button class="btn primary" onclick="alert('Profile update request saved in this demo.')">Save profile changes</button>
+   </div>
+   <div class="card"><h2>Verification checklist</h2><p>✓ Farmer identity submitted</p><p>✓ Farm location confirmed</p><p>✓ Contact number verified</p><p class="muted">Product-specific checks may be required for certain categories, including milk and dairy.</p></div>
+  </section>
+
+  <section class="page" id="help">
+   <h1>Help & support</h1><p class="sub">Need help listing products, managing an order or receiving a payment?</p>
+   <div class="grid2">
+    <div class="card"><h2>Contact Khet2Ghar support</h2><div class="field"><label>What do you need help with?</label><select id="helpTopic"><option>Product listing</option><option>Customer order</option><option>Payment or payout</option><option>Account verification</option><option>Other</option></select></div><div class="field" style="margin-top:12px"><label>Message</label><textarea id="helpMessage" placeholder="Describe your issue..."></textarea></div><button class="btn primary" style="margin-top:12px" onclick="alert('Your support request has been recorded in this demo.')">Submit request</button></div>
+    <div class="card"><h2>Common questions</h2><p><b>When do customers see my product?</b><br><span class="muted">After your farmer account is verified and the listing is approved where required.</span></p><p><b>Can I change my available quantity?</b><br><span class="muted">Yes. Open My Listings and edit the product at any time.</span></p><p><b>How do I get paid?</b><br><span class="muted">Completed orders are settled digitally to your registered payment account.</span></p></div>
+   </div>
+  </section>
+ </main>
+</div>
+</div>
+
+<div class="modal" id="deleteModal"><div class="modal-box" style="max-width:390px"><div class="modal-head"><h2>Remove listing?</h2><button class="close" onclick="closeDelete()">×</button></div><p class="muted">This product will no longer be visible to customers.</p><div class="form-actions"><button class="btn danger" id="confirmDelete">Remove product</button><button class="btn" onclick="closeDelete()">Cancel</button></div></div></div>
+<script>
+let products=[
+{id:1,name:'Fresh cow milk',category:'Milk & Dairy',price:105,unit:'litre',qty:18,availability:'Available today',emoji:'🥛',status:'Active'},
+{id:2,name:'Seasonal vegetables',category:'Vegetables',price:85,unit:'kg',qty:32,availability:'Available today',emoji:'🥬',status:'Active'},
+{id:3,name:'Fresh paneer',category:'Milk & Dairy',price:420,unit:'kg',qty:5,availability:'Available tomorrow',emoji:'🧀',status:'Active'},
+{id:4,name:'Free-range eggs',category:'Eggs & Poultry',price:180,unit:'dozen',qty:0,availability:'Temporarily unavailable',emoji:'🥚',status:'Paused'}
+];
+let orders=[
+{id:'K2G-24107',customer:'Anita Shrestha',product:'Fresh cow milk',qty:'2 litres',total:'Rs 210',date:'25 Dec 2026',status:'New'},
+{id:'K2G-24102',customer:'Ramesh Karki',product:'Seasonal vegetables',qty:'3 kg',total:'Rs 255',date:'25 Dec 2026',status:'New'},
+{id:'K2G-24098',customer:'Mina Maharjan',product:'Fresh paneer',qty:'1 kg',total:'Rs 420',date:'26 Dec 2026',status:'Preparing'},
+{id:'K2G-24076',customer:'Sujan Rai',product:'Fresh cow milk',qty:'1 litre',total:'Rs 105',date:'23 Dec 2026',status:'Completed'}
+];
+let nextId=5,deleteId=null;
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('active',a.dataset.page===id));let names={dashboard:'Dashboard',listings:'My Listings',add:'Add a Product',orders:'Orders',earnings:'Earnings & Payments',profile:'Farm Profile & Verification',help:'Help & Support'};document.getElementById('crumb').textContent=names[id]||id;document.getElementById('sidebar').classList.remove('open');document.getElementById('backdrop').classList.remove('show');if(id==='listings')renderListings();if(id==='orders')renderOrders();window.scrollTo(0,0)}
+function toggleMenu(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('backdrop').classList.toggle('show')}
+document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showPage(a.dataset.page)}));
+function renderListings(){let el=document.getElementById('listingRows');el.innerHTML=products.map(p=>`<tr><td><div class="product"><div class="thumb">${p.emoji||'🌾'}</div><div><b>${esc(p.name)}</b><div class="muted">${esc(p.category)}</div></div></div></td><td><b>Rs ${p.price}</b></td><td>${p.qty}</td><td>${esc(p.unit)}</td><td><span class="badge ${p.status==='Active'?'ok':'pending'}">${p.status}</span></td><td><div class="actions"><button class="btn" onclick="editProduct(${p.id})">Edit</button><button class="btn danger" onclick="askDelete(${p.id})">Remove</button></div></td></tr>`).join('')||'<tr><td colspan="6" class="empty">You have not listed any products yet.</td></tr>';document.getElementById('statListings').textContent=products.filter(p=>p.status==='Active').length}
+function renderOrders(){let f=document.getElementById('orderFilter').value;let list=orders.filter(o=>f==='All'||o.status===f);document.getElementById('orderRows').innerHTML=list.map(o=>`<tr><td><b>${o.id}</b></td><td>${esc(o.customer)}</td><td>${esc(o.product)}</td><td>${o.qty}</td><td>${o.total}</td><td>${o.date}</td><td><select class="btn" onchange="setOrderStatus('${o.id}',this.value)">${['New','Preparing','Ready for pickup','Completed'].map(s=>`<option ${s===o.status?'selected':''}>${s}</option>`).join('')}</select></td></tr>`).join('')||'<tr><td colspan="7" class="empty">No orders found.</td></tr>';document.getElementById('recentOrders').innerHTML=orders.slice(0,3).map(o=>`<tr><td>${o.id}</td><td>${esc(o.product)}</td><td>${o.qty}</td><td>${o.date}</td><td><span class="badge ${o.status==='Completed'?'ok':o.status==='New'?'pending':'processing'}">${o.status}</span></td></tr>`).join('');document.getElementById('statOrders').textContent=orders.filter(o=>o.status==='New').length}
+function setOrderStatus(id,status){let o=orders.find(x=>x.id===id);if(o)o.status=status;renderOrders()}
+function resetProductForm(){document.getElementById('productForm').reset();document.getElementById('editId').value='';document.getElementById('addTitle').textContent='Add a new product';document.querySelector('#productForm button[type=submit]').textContent='Publish listing'}
+function editProduct(id){let p=products.find(x=>x.id===id);if(!p)return;showPage('add');document.getElementById('editId').value=id;document.getElementById('pname').value=p.name;document.getElementById('category').value=p.category;document.getElementById('price').value=p.price;document.getElementById('unit').value=p.unit;document.getElementById('qty').value=p.qty;document.getElementById('available').value=p.availability;document.getElementById('addTitle').textContent='Edit product listing';document.querySelector('#productForm button[type=submit]').textContent='Save changes'}
+document.getElementById('productForm').addEventListener('submit',e=>{e.preventDefault();let id=Number(document.getElementById('editId').value);let name=document.getElementById('pname').value.trim();let category=document.getElementById('category').value;let price=Number(document.getElementById('price').value);let qty=Number(document.getElementById('qty').value);let unit=document.getElementById('unit').value;let availability=document.getElementById('available').value;let emoji=category==='Milk & Dairy'?'🥛':category==='Vegetables'?'🥬':category==='Fruits'?'🍎':category==='Eggs & Poultry'?'🥚':'🌾';let status=availability==='Temporarily unavailable'||qty===0?'Paused':'Active';if(id){let p=products.find(x=>x.id===id);Object.assign(p,{name,category,price,qty,unit,availability,emoji,status})}else products.unshift({id:nextId++,name,category,price,qty,unit,availability,emoji,status});resetProductForm();renderListings();showPage('listings')});
+function askDelete(id){deleteId=id;document.getElementById('deleteModal').classList.add('open')}
+function closeDelete(){document.getElementById('deleteModal').classList.remove('open');deleteId=null}
+document.getElementById('confirmDelete').onclick=()=>{products=products.filter(p=>p.id!==deleteId);closeDelete();renderListings()}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+renderListings();renderOrders();
+</script>
+</body></html>
