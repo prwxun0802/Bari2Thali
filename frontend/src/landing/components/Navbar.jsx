@@ -9,7 +9,7 @@ export default function Navbar() {
   return (
     <header className="lp-navbar">
       <div className="lp-wrap lp-navbar-row">
-        <Link to="/#home" className="lp-brand" onClick={close}>Khet2Ghar</Link>
+        <Link to="/#home" className="lp-brand" onClick={close}>Bari2Thali</Link>
         <button type="button" className="lp-menu" aria-label="Toggle menu" aria-expanded={open} onClick={() => setOpen(!open)}>
           ☰
         </button>
