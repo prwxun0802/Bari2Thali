@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router'
 import AdminDashboard from './admin/AdminDashboard.jsx'
+import ConsumerDashboard from './consumer/ConsumerDashboard.jsx'
 import RequireRole from './auth/RequireRole.jsx'
 import AuthPage from './landing/AuthPage.jsx'
 import ComingSoon from './landing/ComingSoon.jsx'
@@ -13,7 +14,7 @@ function App() {
         <Route path="/login" element={<AuthPage key="login" mode="login" />} />
         <Route path="/register" element={<AuthPage key="register" mode="register" />} />
         <Route path="/farmer/*" element={<RequireRole role="farmer"><ComingSoon title="Farmer Dashboard" /></RequireRole>} />
-        <Route path="/customer/*" element={<RequireRole role="customer"><ComingSoon title="Customer Dashboard" /></RequireRole>} />
+        <Route path="/customer/*" element={<RequireRole role="customer"><ConsumerDashboard onLogout={() => window.location.assign("/")} /></RequireRole>} />
         <Route path="/admin/*" element={<RequireRole role="admin"><AdminDashboard /></RequireRole>} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
