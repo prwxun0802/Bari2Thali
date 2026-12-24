@@ -23,7 +23,7 @@ export default function LandingPage() {
         <section id="home" className="lp-wrap lp-hero">
           <div>
             <h1>Fresh from the farm, straight to your home</h1>
-            <p>Khet2Ghar connects farmers directly with customers, so growers can sell their produce and families know where their food comes from.</p>
+            <p>Bari2Thali connects farmers directly with customers, so growers can sell their produce and families know where their food comes from.</p>
             <div className="lp-actions">
               <Link to="/register?role=customer" className="lp-btn lp-primary">Shop fresh produce</Link>
               <Link to="/register?role=farmer" className="lp-btn">Sell your harvest</Link>
@@ -60,12 +60,12 @@ export default function LandingPage() {
         </section>
 
         <section id="about" className="lp-wrap lp-section lp-about">
-          <h2>About Khet2Ghar</h2>
-          <p>“Khet” means field and “ghar” means home. Our goal is to shorten the path between the two. Farmers get a direct way to reach buyers, and customers get a simple way to order produce and see its price.</p>
+          <h2>About Bari2Thali</h2>
+          <p>“Bari” means farm field and “thali” means plate. Our goal is to shorten the path between the two. Farmers get a direct way to reach buyers, and customers get a simple way to order produce and see its price.</p>
         </section>
 
         <section id="features" className="lp-wrap lp-section">
-          <h2>Why Khet2Ghar</h2>
+          <h2>Why Bari2Thali</h2>
           <div className="lp-grid">
             {features.map((f) => (
               <article key={f.title} className="lp-card">

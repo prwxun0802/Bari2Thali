@@ -6,7 +6,7 @@ export default function Footer() {
     <footer id="contact" className="lp-footer">
       <div className="lp-wrap lp-footer-grid">
         <div>
-          <div className="lp-brand">Khet2Ghar</div>
+          <div className="lp-brand">Bari2Thali</div>
           <p>From the farm to your home.</p>
         </div>
         <div>
@@ -27,7 +27,7 @@ export default function Footer() {
           ))}
         </div>
       </div>
-      <p className="lp-copy">© {new Date().getFullYear()} Khet2Ghar</p>
+      <p className="lp-copy">© {new Date().getFullYear()} Bari2Thali</p>
     </footer>
   )
 }

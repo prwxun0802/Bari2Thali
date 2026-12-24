@@ -11,7 +11,7 @@ export default function Home() {
     <>
       <section className="k2g-banner">
         <h1>Namaste, {profile.name} 🙏</h1>
-        <p>Fresh from the khet to your ghar.</p>
+        <p>Fresh from the bari to your thali.</p>
         <form className="k2g-row" onSubmit={(e) => { e.preventDefault(); go('browse', { q }); }}>
           <input aria-label="Search products" placeholder="Search vegetables, fruits…" value={q} onChange={(e) => setQ(e.target.value)} />
           <button className="k2g-btn k2g-accent">Search</button>

@@ -18,6 +18,6 @@ export const PRODUCTS = [
 ];
 
 export const SAMPLE_NOTIFICATIONS = [
-  { id: 'n1', title: 'Welcome to Khet2Ghar', body: 'Sample notification.', read: false },
+  { id: 'n1', title: 'Welcome to Bari2Thali', body: 'Sample notification.', read: false },
   { id: 'n2', title: 'Delivery updates', body: 'Sample: order updates would appear here.', read: false },
 ];

@@ -36,7 +36,7 @@ export const steps = [
   { title: 'Farmers list produce', text: 'A farmer adds products with price and quantity.' },
   { title: 'Customers order', text: 'Customers browse the listings and choose what they need.' },
   { title: 'The order is prepared', text: 'The farmer receives the order and gets it ready.' },
-  { title: 'Khet to ghar', text: 'The produce is delivered from the field to the home.' },
+  { title: 'Bari to thali', text: 'The produce is delivered from the field to your plate.' },
 ]
 
 export const features = [

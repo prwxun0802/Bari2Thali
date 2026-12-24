@@ -31,7 +31,7 @@ export default function AdminSidebar({ open, onClose }) {
   return (
     <>
       <aside className={`adm-sidebar ${open ? 'is-open' : ''}`}>
-        <Link to="/" className="adm-brand" style={{ color: "#fff" }}>Khet2Ghar</Link>
+        <Link to="/" className="adm-brand" style={{ color: "#fff" }}>Bari2Thali</Link>
         <nav>
           {menu.map((group) => (
             <div key={group.title}>
