@@ -20,7 +20,7 @@ function Layout() {
   return (
     <div className="k2g">
       <nav className="k2g-nav" aria-label="Customer">
-        <div className="k2g-brand">🌱 Khet2Ghar</div>
+        <a href="/" className="k2g-brand" style={{ color: "inherit", textDecoration: "none" }}>🌱 Khet2Ghar</a>
         {NAV.map(([name, icon, label]) => (
           <button key={name} aria-current={page.name === name ? 'page' : undefined} onClick={() => go(name)}>
             <span aria-hidden="true">{icon}</span> {label}{counts[name] ? <b>{counts[name]}</b> : null}

@@ -1,4 +1,4 @@
-import { NavLink } from 'react-router'
+import { Link, NavLink } from 'react-router'
 
 const menu = [
   { title: 'Overview', links: [['/admin', 'Dashboard']] },
@@ -31,7 +31,7 @@ export default function AdminSidebar({ open, onClose }) {
   return (
     <>
       <aside className={`adm-sidebar ${open ? 'is-open' : ''}`}>
-        <div className="adm-brand">Khet2Ghar</div>
+        <Link to="/" className="adm-brand" style={{ color: "#fff" }}>Khet2Ghar</Link>
         <nav>
           {menu.map((group) => (
             <div key={group.title}>
