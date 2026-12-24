@@ -1,22 +1,24 @@
-import { useState } from 'react'
-import { BrowserRouter, Route, Routes } from 'react-router'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router'
 import AdminDashboard from './admin/AdminDashboard.jsx'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
-
+import RequireRole from './auth/RequireRole.jsx'
+import AuthPage from './landing/AuthPage.jsx'
+import ComingSoon from './landing/ComingSoon.jsx'
+import LandingPage from './landing/LandingPage.jsx'
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/admin/*" element={<AdminDashboard />} />
-        <Route path="*" element={<StarterPage />} />
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/login" element={<AuthPage key="login" mode="login" />} />
+        <Route path="/register" element={<AuthPage key="register" mode="register" />} />
+        <Route path="/farmer/*" element={<RequireRole role="farmer"><ComingSoon title="Farmer Dashboard" /></RequireRole>} />
+        <Route path="/customer/*" element={<RequireRole role="customer"><ComingSoon title="Customer Dashboard" /></RequireRole>} />
+        <Route path="/admin/*" element={<RequireRole role="admin"><AdminDashboard /></RequireRole>} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
   )
 }
-
 
 export default App
